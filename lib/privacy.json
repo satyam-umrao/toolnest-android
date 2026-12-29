@@ -1,0 +1,38 @@
+[
+  [
+    "ToolNest for Android",
+    "Updated 25 December 2026. Satyam Umrao (satyamtechlabs) develops ToolNest for Android (com.technologies.toolnestai). This policy covers the release app. You can use the tools offline without an account. ToolNest does not upload your files, sell personal data, serve ads, track activity for analytics or use your content to train models."
+  ],
+  [
+    "Files you choose",
+    "ToolNest uses the system picker to access the files you select, including photos, PDFs, documents and archives. They can contain personal information such as faces, signatures, location metadata or financial records. ToolNest reads filenames, file types, sizes, metadata and contents to open, preview, edit, convert and save files. It also processes text you enter, searches and editing choices locally."
+  ],
+  [
+    "Storage and security",
+    "Imports and saved results are kept in app-private storage. ToolNest uses Android’s app isolation and does not add a separate password or encryption layer. Protect access to your device. The release disables Internet access and requests exclusion from Android cloud backup and device migration. Export copies before changing phones."
+  ],
+  [
+    "How long data stays",
+    "Private copies stay until you delete them, clear app storage or uninstall. Recents tracks up to 40 filenames. Falling off that list does not delete a file. Bookmarks, settings and onboarding status let you resume work and keep your preferences. They remain until changed, cleared or removed with app data. Temporary previews and working files may remain until cleanup."
+  ],
+  [
+    "Review, export or delete",
+    "Long-press a file in Recents or open Settings → Storage & privacy → Manage older copies when available. Choose Share or Downloads to export, or Delete to remove the private copy and its history entry and bookmark. Hiding filenames only changes Home. Use Clear bookmarks under Reading and Clear temporary files under Storage & privacy. Close active tools first. To erase all local data, export anything you need, then clear ToolNest storage in Android settings or uninstall."
+  ],
+  [
+    "When other services receive data",
+    "A storage provider may download a file you select. Sharing sends the chosen file to the destination you select. Printing gives the document to the print service. Copying places the selected value on the system clipboard. Downloads saves a separate copy outside ToolNest. Files may include metadata. Other apps, providers or sync services may process these copies under their own policies. Deleting ToolNest data leaves originals, exports, clipboard entries and recipients’ copies outside the app untouched."
+  ],
+  [
+    "Teens and adults",
+    "ToolNest is designed for people aged 13 and older. It does not ask for your date of birth. If local law requires permission from a parent or guardian, ask them before using ToolNest or contacting support. Never send private documents to support. If you are concerned about personal information a young person sent us, contact support@satyamumrao.in so we can investigate and remove it where permitted."
+  ],
+  [
+    "Support email",
+    "For support or privacy questions, email Satyam Umrao (satyamtechlabs) at support@satyamumrao.in. Please do not attach private documents. If you email us, we and our email providers process your address, message and any attachments to respond to your request. We keep correspondence only as long as needed to resolve the request, meet legal obligations or handle disputes. This is separate from local file processing."
+  ],
+  [
+    "Your privacy rights",
+    "We cannot retrieve files that exist only on your device. For personal data we hold, contact support@satyamumrao.in to request access, correction, deletion, restriction or portability, object to processing or withdraw any consent. Your rights depend on applicable law. You may also raise a complaint with your local privacy authority."
+  ]
+]
